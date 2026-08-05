@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+*.egg-info/
+.pytest_cache/
+trained_weights.npy
+trained_weights_*.npy
+*_history.npy

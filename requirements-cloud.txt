@@ -1,0 +1,11 @@
+# Optional dependencies for cloud / external backends
+-r requirements.txt
+
+# IBM Quantum (Qiskit Aer + Runtime)
+pennylane-qiskit>=0.36.0
+qiskit-aer>=0.13.0
+qiskit-ibm-runtime>=0.20.0
+
+# Amazon Braket
+amazon-braket-sdk>=1.70.0
+amazon-braket-pennylane-plugin>=1.20.0
